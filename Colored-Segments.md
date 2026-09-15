@@ -1,4 +1,6 @@
-## Installation
+Use my [MPV Config](https://github.com/ElectricArdvark/jumpskip/wiki/MPV-Config)
+
+**or**
 
 Download [modernz.lua](https://raw.githubusercontent.com/ElectricArdvark/jumpskip/main/config/scripts/modernz.lua) and [modernz.conf](https://raw.githubusercontent.com/ElectricArdvark/jumpskip/main/config/script-opts/modernz.conf)
 
