@@ -2,6 +2,8 @@ Downlaod [Here](https://raw.githubusercontent.com/ElectricArdvark/jumpskip/main/
 
 ## Features
 - OSC by Modernz.
+- Colored segments in seekbar.
+- Change quality of internet videos (yt-dlp required).
 - Automatically loads matching files from the same directory into a playlist.
 - Precise seeking.
 - Thumbnails.
@@ -20,3 +22,4 @@ Downlaod [Here](https://raw.githubusercontent.com/ElectricArdvark/jumpskip/main/
 | **hold-to-speedup.lua** | Speeds up the video spacebar is held and reverts it to normal speed when released |
 | **pip_lite.lua** | Adds a PiP mode when pin (ontop) is enabled (modernz) |
 | **delete_current_file.lua** | Instantly deletes the file that is currently playing via keyboard shortcut |
+| **selectformat.lua** | Selecting the format of internet videos |
