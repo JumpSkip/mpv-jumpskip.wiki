@@ -1,5 +1,5 @@
 ## Features
-- OSC by Modernz.
+- OSC by Modernz (Custom).
 - Colored segments in seekbar.
 - Change quality of internet videos (yt-dlp required).
 - Automatically loads matching files from the same directory into a playlist.
