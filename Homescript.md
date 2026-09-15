@@ -1,0 +1,20 @@
+## Features
+- OSC by Modernz.
+- Automatically loads matching files from the same directory into a playlist.
+- Precise seeking.
+- Thumbnails.
+- Hold space to speedup video.
+- Save video position on exit.
+- New inputs:
+**left click** to pause/unpause - **Delete** to delete file - Up/Down arrows to change volume...
+- ...
+
+## Scripts
+ Script | Description |
+|--------|-------------|
+| **jumpskip.lua** | A-B loop with OSD position indicator |
+| **modernz.lua** | A sleek and modern OSC |
+| **thumbfast.lua** | High-performance on-the-fly thumbnailer |
+| **hold-to-speedup.lua** | Speeds up the video spacebar is held and reverts it to normal speed when released |
+| **pip_lite.lua** | Adds a PiP mode when pin (ontop) is enabled (modernz) |
+| **delete_current_file.lua** | Instantly deletes the file that is currently playing via keyboard shortcut |
