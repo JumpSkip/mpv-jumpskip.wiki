@@ -1,3 +1,5 @@
+Downlaod [Here](https://raw.githubusercontent.com/ElectricArdvark/jumpskip/main/config/config.zip)
+
 ## Features
 - OSC by Modernz.
 - Automatically loads matching files from the same directory into a playlist.
