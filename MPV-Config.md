@@ -1,5 +1,3 @@
-Downlaod [Here](https://raw.githubusercontent.com/ElectricArdvark/jumpskip/main/config/config.zip)
-
 ## Features
 - OSC by Modernz.
 - Colored segments in seekbar.
@@ -12,6 +10,24 @@ Downlaod [Here](https://raw.githubusercontent.com/ElectricArdvark/jumpskip/main/
 - New inputs:
 **left click** to pause/unpause - **Delete** to delete file - Up/Down arrows to change volume...
 - ...
+
+## Installation
+
+1. Downlaod [Here](https://raw.githubusercontent.com/ElectricArdvark/jumpskip/main/config/config.zip)
+
+2. a) For Portable mpv:
+
+Copy `All` into your mpv directory:
+
+   `mpv/portable_config/`
+
+  b) For Standard System mpv:
+- **Windows**:
+  - Script: `%APPDATA%\mpv\`
+  - Config: `%APPDATA%\mpv\`
+- **Linux / macOS**:
+  - Script: `~/.config/mpv/`
+  - Config: `~/.config/mpv/`
 
 ## Scripts
  Script | Description |
