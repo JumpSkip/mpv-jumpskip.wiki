@@ -1,3 +1,10 @@
+Release 1.3 (September 17, 2026)
+
+- Added IntroDB movies.
+- Fixed colored segments not extending to edge of seekbar.
+- Added segments time in console in hours:minutes:seconds.
+
+
 Release 1.2 (September 16, 2026)
 
 - Added Master and per-type specific toggles for coloured seekbar segments.
