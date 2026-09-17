@@ -32,7 +32,7 @@ Copy `All` into your mpv directory:
 ## Scripts
  Script | Description |
 |--------|-------------|
-| **jumpskip.lua** | A-B loop with OSD position indicator |
+| **jumpskip.lua** | Detects and skips media segments |
 | **modernz.lua** | A sleek and modern OSC |
 | **thumbfast.lua** | High-performance on-the-fly thumbnailer |
 | **hold-to-speedup.lua** | Speeds up the video spacebar is held and reverts it to normal speed when released |
