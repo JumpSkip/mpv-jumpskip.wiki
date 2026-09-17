@@ -39,3 +39,4 @@ Copy `All` into your mpv directory:
 | **pip_lite.lua** | Adds a PiP mode when pin (ontop) is enabled (modernz) |
 | **delete_current_file.lua** | Instantly deletes the file that is currently playing via keyboard shortcut |
 | **selectformat.lua** | Selecting the format of internet videos |
+| **jamak.lua** | Interactive OpenSubtitles downloader. Requires [setting-up](https://github.com/arrufat/mpv-jamak)|
