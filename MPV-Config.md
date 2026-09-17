@@ -35,7 +35,7 @@ Copy `All` into your mpv directory:
 | **jumpskip.lua** | Detects and skips media segments |
 | **modernz.lua** | A sleek and modern OSC |
 | **thumbfast.lua** | High-performance on-the-fly thumbnailer |
-| **hold-to-speedup.lua** | Speeds up the video spacebar is held and reverts it to normal speed when released |
+| **hold-to-speedup.lua** | Speeds up the video when spacebar is held and reverts it to normal speed when released |
 | **pip_lite.lua** | Adds a PiP mode when pin (ontop) is enabled (modernz) |
 | **delete_current_file.lua** | Instantly deletes the file that is currently playing via keyboard shortcut |
 | **selectformat.lua** | Selecting the format of internet videos |
