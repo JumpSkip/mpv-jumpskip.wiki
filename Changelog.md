@@ -1,9 +1,14 @@
+Release 1.4 (September 17, 2026)
+
+- Fixed chapter marker naming.
+- Added default chapter naming.
+- Fixed seekbar right-hand corner radius.
+
 Release 1.3 (September 17, 2026)
 
 - Added IntroDB movies.
 - Fixed colored segments not extending to edge of seekbar.
 - Added segments time in console in hours:minutes:seconds.
-
 
 Release 1.2 (September 16, 2026)
 
