@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> Make sure to always re-install the ModernZ files after a new update.
+
 Use my [MPV Config](https://github.com/ElectricArdvark/jumpskip/wiki/MPV-Config)
 
 **or**
