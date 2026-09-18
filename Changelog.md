@@ -1,3 +1,10 @@
+Release 1.5 (September 18, 2026)
+
+- Added Per-provider, media type priority.
+- Fixed colored segments empty gap.
+- Added version numbering.
+- Modified README.
+
 Release 1.4 (September 17, 2026)
 
 - Fixed chapter marker naming.
