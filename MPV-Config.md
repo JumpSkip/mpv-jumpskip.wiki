@@ -11,6 +11,9 @@
 **left click** to pause/unpause - **Delete** to delete file - Up/Down arrows to change volume...
 - ...
 
+> [!Note]
+> You can check quarried segments in **Console**.
+
 ## Installation
 
 1. Downlaod [Here](https://raw.githubusercontent.com/ElectricArdvark/jumpskip/main/config/config.zip)
@@ -38,5 +41,5 @@ Copy `All` into your mpv directory:
 | **hold-to-speedup.lua** | Speeds up the video when spacebar is held and reverts it to normal speed when released |
 | **pip_lite.lua** | Adds a PiP mode when pin (ontop) is enabled (modernz) |
 | **delete_current_file.lua** | Instantly deletes the file that is currently playing via keyboard shortcut |
-| **selectformat.lua** | Selecting the format of internet videos |
-| **jamak.lua** | Interactive OpenSubtitles downloader. Requires [setting-up](https://github.com/arrufat/mpv-jamak)|
+| **selectformat.lua** | Selecting the format of internet videos **`Ctrl+d`** |
+| **jamak.lua** | Interactive OpenSubtitles downloader **`Ctrl+s`**. Requires [setting-up](https://github.com/arrufat/mpv-jamak#configuration)|
