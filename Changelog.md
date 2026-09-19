@@ -1,6 +1,6 @@
 Release 1.6 (September 19, 2026)
 
-- Added Directory filter. Fixes [#1](https://github.com/ElectricArdvark/jumpskip/commit/fd44761a3a2432963d713eed16da47f42e4d59bf) https://github.com/ElectricArdvark/jumpskip/issues/1
+- Added Directory filter. Fixes [#1](https://github.com/ElectricArdvark/jumpskip/issues/1)
 - Removed provider_priority= as redundant
 
 Release 1.5 (September 18, 2026)
