@@ -1,3 +1,8 @@
+Release 1.6 (September 19, 2026)
+
+- Added Directory filter #1
+- Removed provider_priority= as redundant
+
 Release 1.5 (September 18, 2026)
 
 - Added Per-provider, media type priority.
