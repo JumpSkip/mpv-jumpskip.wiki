@@ -1,6 +1,6 @@
 Release 1.6 (September 19, 2026)
 
-- Added Directory filter fd44761
+- Added Directory filter. Fixes #1
 - Removed provider_priority= as redundant
 
 Release 1.5 (September 18, 2026)
