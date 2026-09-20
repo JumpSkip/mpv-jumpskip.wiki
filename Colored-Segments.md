@@ -1,26 +1,53 @@
 > [!IMPORTANT]
-> Make sure to always re-install the ModernZ files after a new update.
+> Make sure to always re-install the ModernZ or uosc files after a new update.
 
 Use my [MPV Config](https://github.com/ElectricArdvark/jumpskip/wiki/MPV-Config)
 
 **or**
 
-Download [modernz.lua](https://raw.githubusercontent.com/ElectricArdvark/jumpskip/main/config/scripts/modernz.lua) and [modernz.conf](https://raw.githubusercontent.com/ElectricArdvark/jumpskip/main/config/script-opts/modernz.conf)
+<details>
+<summary>ModernZ</summary>
 
-### For Portable mpv:
-1. Copy `modernz.lua` into your mpv `scripts` directory:
+1. Download 
+[modernz.lua](https://raw.githubusercontent.com/ElectricArdvark/jumpskip/main/config/scripts/modernz.lua) and [modernz.conf](https://raw.githubusercontent.com/ElectricArdvark/jumpskip/main/config/script-opts/modernz.conf)
+
+2. Copy both into your mpv directory:
+
+  a) For Portable mpv:
 
    `mpv/portable_config/scripts/modernz.lua`
    
-2. Copy `modernz.conf` into your mpv `script-opts` directory:
-
    `mpv/portable_config/script-opts/modernz.conf`
    
 
-### For Standard System mpv:
+  b) For Standard System mpv:
 - **Windows**:
   - Script: `%APPDATA%\mpv\scripts\modernz.lua`
   - Config: `%APPDATA%\mpv\script-opts\modernz.conf`
 - **Linux / macOS**:
   - Script: `~/.config/mpv/scripts/modernz.lua`
   - Config: `~/.config/mpv/script-opts/modernz.conf`
+</details>
+
+<details>
+<summary>uosc</summary>
+
+1. Download [uosc](https://raw.githubusercontent.com/ElectricArdvark/jumpskip/main/config/uosc_v5.13.0/uosc_v5.13.0.zip) 
+
+2. Extract `Only` **scripts** and **script-opts** folders contents into your mpv directory:
+
+  a) For Portable mpv:
+
+   `mpv/portable_config/scripts/uosc/`
+
+   `mpv/portable_config/script-opts/uosc.conf`
+   
+
+  b) For Standard System mpv:
+- **Windows**:
+  - `%APPDATA%\mpv\scripts\uosc\`
+  - `%APPDATA%\mpv\script-opts\uosc.conf`
+- **Linux / macOS**:
+  - `~/.config/mpv/scripts/uosc/`
+  - `~/.config/mpv/script-opts/uosc.conf`
+</details>
