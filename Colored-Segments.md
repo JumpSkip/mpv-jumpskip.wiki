@@ -4,9 +4,9 @@
 Use my [MPV Config](https://github.com/ElectricArdvark/jumpskip/wiki/MPV-Config)
 
 **or**
-
+## ModernZ
 <details>
-<summary>ModernZ</summary>
+<summary></summary>
 
 1. Download 
 [modernz.lua](https://raw.githubusercontent.com/ElectricArdvark/jumpskip/main/config/scripts/modernz.lua) and [modernz.conf](https://raw.githubusercontent.com/ElectricArdvark/jumpskip/main/config/script-opts/modernz.conf)
@@ -29,8 +29,9 @@ Use my [MPV Config](https://github.com/ElectricArdvark/jumpskip/wiki/MPV-Config)
   - Config: `~/.config/mpv/script-opts/modernz.conf`
 </details>
 
+## uosc
 <details>
-<summary>uosc</summary>
+<summary></summary>
 
 1. Download [uosc](https://raw.githubusercontent.com/ElectricArdvark/jumpskip/main/config/uosc_v5.13.0/uosc_v5.13.0.zip) 
 
