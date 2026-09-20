@@ -1,3 +1,7 @@
+Release 1.7 (September 20, 2026)
+
+- Added Chapter-based skipping
+
 Release 1.6 (September 19, 2026)
 
 - Added Directory filter (inclusion & exclusion). Fixes [#1](https://github.com/ElectricArdvark/jumpskip/issues/1)
