@@ -1,5 +1,5 @@
 ## Features
-- OSC by Modernz (Custom).
+- OSC by Modernz or usoc (Modified for colored segments).
 - Colored segments in seekbar.
 - Change quality of internet videos (yt-dlp required).
 - Automatically loads matching files from the same directory into a playlist.
@@ -7,6 +7,7 @@
 - Thumbnails.
 - Hold space to speedup video.
 - Save video position on exit.
+- Filter working directories.
 - New inputs:
 **left click** to pause/unpause - **Delete** to delete file - Up/Down arrows to change volume...
 - ...
@@ -16,21 +17,19 @@
 
 ## Installation
 
-1. Downlaod [Here](https://raw.githubusercontent.com/ElectricArdvark/jumpskip/main/config/config.zip)
+1. Downlaod either [Modernz](https://raw.githubusercontent.com/ElectricArdvark/jumpskip/main/config/ModernZ_v0.3.3/ModernZ_v0.3.3.zip) or [uosc](https://raw.githubusercontent.com/ElectricArdvark/jumpskip/main/config/uosc_v5.13.0/uosc_v5.13.0.zip) 
 
-2. a) For Portable mpv:
+2. Extract contents into your mpv directory:
 
-Copy `All` into your mpv directory:
+  a) For Portable mpv:
 
-   `mpv/portable_config/`
+  - `mpv/portable_config/`
 
   b) For Standard System mpv:
 - **Windows**:
-  - Script: `%APPDATA%\mpv\`
-  - Config: `%APPDATA%\mpv\`
+  - `%APPDATA%\mpv\`
 - **Linux / macOS**:
-  - Script: `~/.config/mpv/`
-  - Config: `~/.config/mpv/`
+  - `~/.config/mpv/`
 
 ## Scripts
  Script | Description |
