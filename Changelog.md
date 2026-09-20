@@ -1,11 +1,12 @@
 Release 1.7 (September 20, 2026)
 
-- Added Chapter-based skipping
+- Added Chapter-based skipping.
+- Added Colored segments support to uosc.
 
 Release 1.6 (September 19, 2026)
 
 - Added Directory filter (inclusion & exclusion). Fixes [#1](https://github.com/ElectricArdvark/jumpskip/issues/1)
-- Removed provider_priority= (redundant)
+- Removed provider_priority= (redundant).
 
 Release 1.5 (September 18, 2026)
 
