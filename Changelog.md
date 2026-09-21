@@ -1,3 +1,7 @@
+Release 1.8 (September 21, 2026)
+
+- Improved media identification
+
 Release 1.7 (September 20, 2026)
 
 - Added Chapter-based skipping.
