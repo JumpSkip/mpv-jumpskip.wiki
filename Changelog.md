@@ -1,6 +1,6 @@
 Release 1.9 (September 24, 2026)
 
-- Added Timestamps Submission
+- Added Timestamps Submission (Requires a provider API key).
 
 Release 1.8 (September 21, 2026)
 
