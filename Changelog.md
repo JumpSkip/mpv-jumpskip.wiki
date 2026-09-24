@@ -1,3 +1,7 @@
+Release 1.9 (September 24, 2026)
+
+- Added Timestamps Submission
+
 Release 1.8 (September 21, 2026)
 
 - Improved media identification
