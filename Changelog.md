@@ -1,10 +1,14 @@
+Release 2.0 (October 1, 2026)
+
+- Added ani-cli support.
+
 Release 1.9 (September 24, 2026)
 
 - Added Timestamps Submission (Requires a provider API key).
 
 Release 1.8 (September 21, 2026)
 
-- Improved media identification
+- Improved media identification.
 
 Release 1.7 (September 20, 2026)
 
