@@ -34,7 +34,7 @@ Use my [MPV Config](https://github.com/ElectricArdvark/jumpskip/wiki/MPV-Config)
 
 1. Download [uosc](https://raw.githubusercontent.com/ElectricArdvark/jumpskip/main/config/uosc_v5.13.0/uosc_v5.13.0.zip) 
 
-2. Extract `Only` **scripts** and **script-opts** folders contents into your mpv directory:
+2. Extract **Only** `uosc`folder from **scripts** and `uosc.conf` from **script-opts** and place them into your mpv directory:
 
   a) For Portable mpv:
 
