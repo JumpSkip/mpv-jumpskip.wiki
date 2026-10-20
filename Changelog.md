@@ -1,3 +1,7 @@
+Release 2.1 (October 20, 2026)
+
+- Migrated TIDB to API v4
+
 Release 2.0 (October 1, 2026)
 
 - Added ani-cli support.
