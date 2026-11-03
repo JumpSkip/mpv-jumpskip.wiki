@@ -1,7 +1,7 @@
 > [!IMPORTANT]
 > Make sure to always re-install the ModernZ or uosc files after a new update.
 
-Use my [MPV Config](https://github.com/ElectricArdvark/jumpskip/wiki/MPV-Config)
+Use my [MPV Config](https://github.com/JumpSkip/mpv-jumpskip/wiki/MPV-Config)
 
 **or**
 
@@ -9,7 +9,7 @@ Use my [MPV Config](https://github.com/ElectricArdvark/jumpskip/wiki/MPV-Config)
 <summary>ModernZ</summary>
 
 1. Download 
-[modernz.lua](https://raw.githubusercontent.com/ElectricArdvark/jumpskip/main/config/scripts/modernz.lua) and [modernz.conf](https://raw.githubusercontent.com/ElectricArdvark/jumpskip/main/config/script-opts/modernz.conf)
+[modernz.lua](https://raw.githubusercontent.com/JumpSkip/mpv-jumpskip/refs/heads/main/config/ModernZ_v0.3.3/scripts/modernz.lua) and [modernz.conf](https://raw.githubusercontent.com/JumpSkip/mpv-jumpskip/refs/heads/main/config/ModernZ_v0.3.3/script-opts/modernz.conf)
 
 2. Copy both into your mpv directory:
 
@@ -32,7 +32,7 @@ Use my [MPV Config](https://github.com/ElectricArdvark/jumpskip/wiki/MPV-Config)
 <details>
 <summary>uosc</summary>
 
-1. Download [uosc](https://raw.githubusercontent.com/ElectricArdvark/jumpskip/main/config/uosc_v5.13.0/uosc_v5.13.0.zip) 
+1. Download [uosc](https://raw.githubusercontent.com/JumpSkip/mpv-jumpskip/main/config/uosc_v5.13.0/uosc_v5.13.0.zip) 
 
 2. Extract **Only** `uosc`folder from **scripts** and `uosc.conf` from **script-opts** and place them into your mpv directory:
 
