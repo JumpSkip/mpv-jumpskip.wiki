@@ -1,4 +1,10 @@
-Release 2.1 (October 20, 2026)
+Release 2.1 (November 3, 2026)
+
+- Refactored Code
+- Fixed jellyfin mpv shim title handling
+- Improved title parsing
+
+Release 2.0.5 (October 20, 2026)
 
 - Migrated TIDB to API v4
 
