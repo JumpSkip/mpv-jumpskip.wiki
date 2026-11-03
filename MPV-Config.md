@@ -17,7 +17,7 @@
 
 ## Installation
 
-1. Downlaod either [Modernz](https://raw.githubusercontent.com/ElectricArdvark/jumpskip/main/config/ModernZ_v0.3.3/ModernZ_v0.3.3.zip) or [uosc](https://raw.githubusercontent.com/ElectricArdvark/jumpskip/main/config/uosc_v5.13.0/uosc_v5.13.0.zip) 
+1. Downlaod either [Modernz](https://raw.githubusercontent.com/JumpSkip/mpv-jumpskip/main/config/ModernZ_v0.3.3/ModernZ_v0.3.3.zip) or [uosc](https://raw.githubusercontent.com/JumpSkip/mpv-jumpskip/main/config/uosc_v5.13.0/uosc_v5.13.0.zip) 
 
 2. Extract contents into your mpv directory:
 
