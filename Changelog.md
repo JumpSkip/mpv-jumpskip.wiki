@@ -1,3 +1,7 @@
+Release 2.2 (November 4, 2026)
+
+- Fixed Chapter-based skipping name handling
+
 Release 2.1 (November 3, 2026)
 
 - Refactored Code
