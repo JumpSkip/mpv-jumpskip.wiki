@@ -1,3 +1,11 @@
+Release 2.3 (November 6, 2026)
+
+- Added Button Color Change
+- Added More Keybinds
+- Added Playlist Prefetching
+- Added Empty Gap Merging
+- Fixed Seekbar Color Painting
+
 Release 2.2 (November 4, 2026)
 
 - Fixed Chapter-based skipping name handling
