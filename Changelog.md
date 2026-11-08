@@ -1,3 +1,7 @@
+Release 2.4 (November 6, 2026)
+
+- **Added AniSkip**
+
 Release 2.3 (November 6, 2026)
 
 - Added Button Color Change
