@@ -1,3 +1,9 @@
+Release 2.5 (November 15, 2026)
+
+- Fixed Foreign title name handling
+- Added Debug script
+- Minor Bug fixes
+
 Release 2.4 (November 6, 2026)
 
 - **Added AniSkip**
